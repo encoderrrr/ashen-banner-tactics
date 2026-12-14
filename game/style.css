@@ -1,0 +1,35 @@
+/* style.css — page shell for Ashen Banner: the 1280x720 canvas centred
+   on a dark backdrop, scaled to fit while keeping its aspect ratio. */
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: #0d1219 radial-gradient(1200px 700px at 50% 38%, #1c2836 0%, #0d1219 70%);
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+#stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+}
+
+#game {
+  width: min(1280px, 98vw, calc(98vh * 16 / 9));
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 12px;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(232, 182, 76, 0.35);
+  cursor: pointer;
+  background: #141a22;
+}
+
+#fallback {
+  display: none;
+}
